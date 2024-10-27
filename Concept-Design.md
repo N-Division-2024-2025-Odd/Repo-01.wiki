@@ -29,9 +29,9 @@
 ### Concept Design 
 | Serial No. | Subfunctions            | Concept 1                                    | Concept 2                               | Concept 3                             | Concept 4            |
 |------------|--------------------------|----------------------------------------------|-----------------------------------------|---------------------------------------|-----------------------|
-| 1          | Movement of the Bot      | Caster Wheels                                | Caster Wheels                           | Wheels                                | Caster Wheels        |
+| 1          | Movement of the Bot      | Caster Wheels                                | Wheels                                  | Caster Wheels                                | Caster Wheels        |
 | 2          | Idol Immersion Control   | Servo Motors                                 | Servo Motors                            | DC Motors                             | DC Motors            |
-| 3          | Platform For Ganpati     | Chain Platform                               | Robotic Arm                             | Conveyor Belt and Chain Platform      | Conveyor Belt        |
+| 3          | Platform For Ganpati     | Chain Platform                               |   Conveyor Belt and Chain Platform      | Robotic Arm     | Conveyor Belt        |
 | 4          | Control System           | Remote Control                               | Remote Control                          | Remote Control                        | Remote Control       |
 | 5          | Shape of the Bot         | Rectangular with Buoyant Sides               | Trolley-Based Platform with Buoyant Base | Trolley-Based Platform with Buoyant Base | Catamaran Style   |
 | 6          |                          |                                              |                                         |                                       |                       |
