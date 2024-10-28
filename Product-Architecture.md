@@ -1,5 +1,6 @@
 ### Function Clustering
-![image](https://github.com/user-attachments/assets/36322a71-0c34-44c3-95b0-bba5d3c639eb)
+![image](https://github.com/user-attachments/assets/137e877f-60c0-4584-ab39-ca8521f46f29)
+
 
 ### **Subsystem List**
 | SL. No. | Subsystem       |
