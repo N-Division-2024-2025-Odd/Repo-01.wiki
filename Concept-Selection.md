@@ -16,7 +16,9 @@ Concept 1:
 
 Concept 2:
 
-![image](https://github.com/user-attachments/assets/612278fb-05da-42d0-8af0-c4535892f8cf)
+![Screenshot 2024-11-11 002433](https://github.com/user-attachments/assets/de444816-4686-45df-8c40-a78cb9ee82fc)
+
+
 
 Concept 3:
 
@@ -54,7 +56,7 @@ Concept 4:
 |            | Ease of Use          | 14              | Smooth and simple operation with minimal human effort (++)                                                    |
 |            | Portability          | -5              | Bulky design due to the conveyor setup, reducing portability (-)                                              |
 |            | Use of Standard Parts| 6               | Uses conveyor components available in the market (+)                                                          |
-|            | Cost                 | 6               | Slightly higher cost due to conveyor motor and belt system (+)                                                |
+|            | Cost                 | 6               | Slightly higher cost due to conveyor motor and belt system and slider (+)                                               |
 | 3          | Safety               | Datum           | Precise robotic control reduces risks of accidents (Datum)                                                    |
 |            | Ease of Use          | Datum           | Requires training but offers controlled operation (Datum)                                                     |
 |            | Portability          | Datum           | Heavy robotic components make it less portable (Datum)                                                        |
