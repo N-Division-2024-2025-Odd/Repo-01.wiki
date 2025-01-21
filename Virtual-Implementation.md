@@ -19,6 +19,9 @@
 ![image](https://github.com/user-attachments/assets/4d106c8f-7d89-446b-92fe-e419b9372b8d)
 ## Conveyer
 ![image](https://github.com/user-attachments/assets/8d1538af-0ea6-4f1a-8da2-4bc6ae90d6fe)
+## FINAL SKETCH OF THE MODEL
+![image](https://github.com/user-attachments/assets/25b9576b-04a6-4aee-af62-1b769342406a)
+
 
 # 3D Modelling
 ## 3D parts
