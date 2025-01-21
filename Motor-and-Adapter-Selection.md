@@ -1,5 +1,4 @@
-# Motor Calculations
-### Here's the text from the image:
+# Motor Calculation:
 
 Step 1: Given Data
 - Material: Acrylic sheet
